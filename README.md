@@ -1,5 +1,7 @@
 # OmniCore
 
+> **Questions about this repository?** Join [Server of Smokkelaar](https://discord.gg/XTkCwmTa97) and use `#diabetes-tech`. Dutch and English are welcome.
+
 OmniCore is an Android app for controlling the Omnipod insulin pump (i.e. the "Pod"s).
 
 It implements the full functionality of the PDM (Personal Diabetes Manager). It also allows you to [close the loop](https://openaps.org/) for insulin delivery using your omnipod; currently integrated into a [customized version of Android APS](https://github.com/winemug/AndroidAPS).
